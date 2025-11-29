@@ -1,6 +1,6 @@
 module "dev_network" {
-  source              = "app.terraform.io/TestTFEPolaris/Network/AWS"
-  version             = "1.0.0"
+  source  = "app.terraform.io/TestTFEPolaris/network/aws"
+  version = "1.0.0"
   vpc_cidr_block      = "10.1.0.0/16"
   vpc_name            = "PolarisDev"
   Public_Subnet_CIDR  = ["10.1.1.0/24", "10.1.2.0/24"]
